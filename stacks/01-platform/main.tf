@@ -24,7 +24,7 @@ locals {
 module "grafana" {
   # The AVM module built on Azure/terraform-azurerm-avm-res-dashboard-grafana (no release yet), from the fork, pinned
   # to a commit. To try unpushed module changes, point this at a local clone of the fork; restore the pin before committing.
-  source = "git::https://github.com/Ily83/terraform-azurerm-avm-res-dashboard-grafana.git?ref=66e0917f461c1f04ebeaa42c47946c280ef142bb"
+  source = "git::https://github.com/Ily83/terraform-azurerm-avm-res-dashboard-grafana.git?ref=816b2bcfa9968cb91c2c7f2ca9da68aa076f0b02"
 
   location        = var.location
   name            = var.grafana_name

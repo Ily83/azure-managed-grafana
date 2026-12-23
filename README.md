@@ -30,8 +30,9 @@ The workspace module isn't in this folder. It's an AVM resource module built on 
 [`Azure/terraform-azurerm-avm-res-dashboard-grafana`](https://github.com/Azure/terraform-azurerm-avm-res-dashboard-grafana),
 which has no release yet. `stacks/01-platform` takes it from the fork
 [`Ily83/terraform-azurerm-avm-res-dashboard-grafana`](https://github.com/Ily83/terraform-azurerm-avm-res-dashboard-grafana),
-pinned to commit `66e0917` (branch `feat/azapi-grafana-avm-checks`). It was tested against Azure on 2026-10-29 (create,
-second plan with no changes, destroy), and its unit tests run in that repository. It passes `avm pre-commit`,
+pinned to commit `816b2bc` (branch `feat/azapi-grafana-avm-checks`). It was tested against Azure on 2026-10-29 (create,
+second plan with no changes, destroy, including private endpoints, a managed private endpoint with its refresh, a lock
+and a user-assigned identity, plus the module's three examples), and its unit tests run in that repository. It passes `avm pre-commit`,
 `avm lint` and `avm pr-check` (which includes `avm check policy`).
 
 - **Changing the module:** work in a clone of the fork, push, then update the commit in the `source` of
